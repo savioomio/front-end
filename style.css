@@ -1,0 +1,41 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    height: 50px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    background-color: #f2f2f24b;
+    backdrop-filter: blur(12px);
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+header ul{
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1280px;
+    padding: 0px 32px;
+}
+
+header a {
+    color: aliceblue;
+}
+
+main section img{
+    height: 100dvh;
+    width: 100%;
+    object-fit: cover;
+    display: flex;
+}
