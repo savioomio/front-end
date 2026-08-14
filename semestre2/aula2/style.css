@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.header {
+    grid-area: header;
+    background-color: rgb(247, 123, 123);
+}
+
+.nav {
+    grid-area: nav;
+    background-color: rgb(51, 88, 51);
+}
+
+.main {
+    grid-area: main;
+    background-color: rgb(130, 130, 255);
+}
+
+.aside {
+    grid-area: aside;
+    background-color: rgb(161, 151, 0);
+}
+
+.footer {
+    grid-area: footer;
+    background-color: rgb(163, 170, 123);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 100px auto 100px;
+    grid-template-rows: repeat(6, 100px);
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        ". footer .";
+    height: 100vh;
+    gap: 20px;
+    width: 100%;
+}
+
+.container>* {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+    .container {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "nav nav header header"
+            "nav nav main main"
+            "aside footer footer .";
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "header header header"
+            "nav nav nav"
+            "main main aside"
+            "footer footer footer";
+    }
+}
+
+/* 
+@media only screen and (min-width: 1280px) and (max-width: 1919px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: repeat(3, 1fr);
+        grid-template-areas:
+            "header header header header"
+            "nav main aside aside"
+            "footer footer footer footer";
+
+    }
+}
+
+@media only screen and (max-width: 1279px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(3, 1fr);
+        grid-template-areas:
+            "header header header"
+            "nav main aside"
+            "footer footer footer";
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 1fr);
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "aside"
+            "footer";
+    }
+}
+
+@media only screen and (orientation: portrait) {
+    .container {
+        gap: 10px;
+    }
+} */
